@@ -7,7 +7,7 @@ Desde PowerShell, en Deliverable_4:
 
 Por defecto exige 21 TXT en Prompts_separados. --esperados 0 desactiva ese control.
 Las rutas relativas se interpretan desde la carpeta de ESTE script, no desde cwd.
-Cada ejecución crea una carpeta nueva en Outputs_D3; no sobrescribe otra corrida.
+Cada ejecución crea una carpeta nueva en Outputs_D4; no sobrescribe otra corrida.
 Ctrl+C conserva los casos terminados y el trace parcial del caso interrumpido.
 No mide exactitud: VALIDADA significa aceptada por validadores y auditor del sistema.
 """
