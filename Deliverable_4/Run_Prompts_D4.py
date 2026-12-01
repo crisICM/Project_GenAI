@@ -1,6 +1,6 @@
 """Ejecutor por lotes del sistema de tres agentes. Python 3.10+, sin pip.
 
-Desde PowerShell, en Deliverable_4:
+Desde PowerShell, en Deliverable_4: (Códigos para correr el modelo anterior sin el agente Fine-Tunned)
     python Run_Prompts_D4.py --listar
     python Run_Prompts_D4.py --limite 1
     python Run_Prompts_D4.py

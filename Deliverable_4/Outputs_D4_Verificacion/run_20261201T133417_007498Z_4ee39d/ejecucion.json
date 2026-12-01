@@ -1,0 +1,82 @@
+{
+  "inicio_utc": "2026-12-01T13:34:17.012679+00:00",
+  "estado_lote": "COMPLETADA",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "configuracion": {
+    "modelo": "ministral-3:3b",
+    "url_ollama": "http://localhost:11434",
+    "temperatura": 0.0,
+    "semilla": 42,
+    "num_ctx": 16384,
+    "num_predict": 3072,
+    "timeout_segundos": 600,
+    "pensar": false,
+    "reintentos_formato": 1,
+    "rondas_correccion": 2,
+    "max_correcciones_por_ronda": 6,
+    "carpeta_prompts": "C:\\Users\\Cristofer\\Desktop\\GenAI\\Deliverable_4\\Outputs_D4_Verificacion\\run_20261201T133417_007498Z_4ee39d\\fuentes"
+  },
+  "ollama": {
+    "modelo": {
+      "name": "ministral-3:3b",
+      "model": "ministral-3:3b",
+      "modified_at": "2026-09-10T22:18:18.2193629-03:00",
+      "size": 2953840808,
+      "digest": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "mistral3",
+        "families": [
+          "mistral3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools"
+      ]
+    },
+    "consultado_utc": "2026-12-01T13:34:14.964020+00:00",
+    "servidor": {
+      "version": "0.40.16"
+    }
+  },
+  "encoding_entradas": "utf-8-sig",
+  "fuentes_sha256": {
+    "Run_Prompts_D4.py": "2ad2326955ccf185ac1595b0a5d9fe6654edaf7187575474c1f186fb6014264d",
+    "coordinador.py": "642d317a31930ce7994aeb309a5bc75657e16e411bc81a41a636ac3f8e964769",
+    "herramientas.py": "967b24dedc44c1704878c0be342f437d6e3ff6ae34912b2410523006b30459de",
+    "agente_1_suministros.txt": "d768887dac75c31658de598aa3b37ffd1aec2ec7f864c1c43e60899945fbf2cb",
+    "agente_2_contexto.txt": "3227ed4b92e73891dcaa5664651795f32ec5d3ffd5664d10d67a7be988742d96",
+    "agente_3_auditor.txt": "3a6111ec8e340b7db280951cffb18c01c7202eb88cc4aa38d67edc08a2a2e3c2",
+    "ubicacion_a2.py": "a1227ab577d25ecdc652c24e2a3f41080b4b82b69b0c7bac5a19ab77acc3d88e",
+    "inferir_a2.py": "30e32fcaf19db7c10062e36e3a35f69b1f3cb89c91c05b13c6d11706ed511da2",
+    "prompt_ubicacion_a2.txt": "79945c31f0c902f4b5dda582c476e534c92fad08ca6faf074727e5cabf0738af",
+    "adapter_config_a2.json": "d87361979a696ab5b37e3d09d0b77fa879459c38f0c8e2286f4cad572a0783d4",
+    "predicciones_a2.json": "ccc083599beeafba08489596ac9c817d03b46369c1fba0e5a11e4d517efa562e"
+  },
+  "casos": [
+    {
+      "id": "caso_001_f82a183d",
+      "archivo_original": "PROMPT_01_CANTIDAD_ESPECIFICADA_NO_DIRECTA.txt",
+      "ruta_original": "C:\\Users\\Cristofer\\Desktop\\GenAI\\Deliverable_4\\Prompts_Separados\\PROMPT_01_CANTIDAD_ESPECIFICADA_NO_DIRECTA.txt",
+      "copia": "entradas/caso_001_f82a183d.txt",
+      "sha256": "5ed4b010ffa9fb9b12325abeb5647b1b9836e8411d8745129f9bf6cece94daf5",
+      "estado": "VALIDADA"
+    }
+  ],
+  "nota": "Los casos PARCIAL con extracción utilizable generan vistas provisionales de 7 y 4 claves. Revisar estado y pendientes en resultados; los JSON de vistas conservan sus claves originales.",
+  "especialista_ubicacion_a2": {
+    "variante": "ajustado",
+    "adaptador": "C:\\Users\\Cristofer\\Desktop\\GenAI\\Deliverable_4\\entrenamiento\\adaptador"
+  },
+  "fin_utc": "2026-12-01T13:34:37.695779+00:00",
+  "segundos_lote": 20.6
+}
