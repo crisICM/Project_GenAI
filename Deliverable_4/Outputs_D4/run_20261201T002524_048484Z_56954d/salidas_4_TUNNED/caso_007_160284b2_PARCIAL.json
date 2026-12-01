@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "pañales completos",
+      "cantidad": 24,
+      "unidad": "pañales"
+    },
+    {
+      "recurso": "agua para beber",
+      "cantidad": null,
+      "unidad": "litros"
+    }
+  ],
+  "direccion_objetivo": "Sede vecinal de Cocholgue, dos curvas después del almacén cerrado en 2023 por la quebrada vieja",
+  "referencias": "Sede antigua de la cancha, antes de la nueva",
+  "urgencia": 3
+}

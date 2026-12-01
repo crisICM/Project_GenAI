@@ -1,0 +1,87 @@
+{
+  "urgencia": {
+    "nivel": 5,
+    "motivo_principal": "Riesgo de colapso estructural por peso del tronco sobre la viga principal",
+    "requiere_rescate_humano": false
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "RESCATE_ESTRUCTURAL",
+      "descripcion": "Troza el tronco del pino con motosierras para evitar que el peso parta la viga principal",
+      "origen": "SOLICITADO",
+      "evidencia": "una cuadrilla municipal con motosierras para trozar el tronco",
+      "id": "o_d70f72b624ea3e927536_1"
+    },
+    {
+      "tipo": "REPARACION_ESTRUCTURAL",
+      "descripcion": "Levantar el poste caído con camión pluma",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "Si la cuadrilla no viene con camión pluma",
+      "condicion_texto": "para evitar desviación de agua de lluvia",
+      "id": "o_65901e1d41cda22af3cc_1",
+      "estado_condicion": "DESCONOCIDA"
+    },
+    {
+      "tipo": "SUPPORT_LOGISTICO",
+      "descripcion": "Solicitar palas, cuerdas de tiro y 30 sacos de arena para estabilizar la estructura",
+      "origen": "SOLICITADO",
+      "evidencia": "palas, cuerdas de tiro y 30 sacos de arena",
+      "id": "o_69ed41cedb47b18b867e_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Punta de Parra, pasaje de tierra",
+    "referencias_acceso": "Sede del garaje donde cayó un pino sobre los cables eléctricos",
+    "localidad_detectada": "Punta de Parra",
+    "estado_ruta": null,
+    "estado_ubicacion": "PARCIAL"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "motosierras",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "una cuadrilla municipal con motosierras para trozar el tronco",
+      "id": "s_a034cdb62ae4dafcc7d3_1"
+    },
+    {
+      "recurso": "sacos de arena",
+      "cantidad": 30,
+      "unidad": "sacos",
+      "evidencia": "30 sacos de arena",
+      "id": "s_f7f680c11f12464cb735_1"
+    }
+  ],
+  "suministros_condicionales": [
+    {
+      "recurso": "palas",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "palas",
+      "condicion": {
+        "texto": "Si la cuadrilla no viene con camión pluma para levantar el poste caído",
+        "efecto": "ALTERNATIVA",
+        "reemplaza_evidencia": null
+      },
+      "id": "s_96442100495aa815bb7b_1",
+      "estado_condicion": "DESCONOCIDA",
+      "reemplaza_a_id": null
+    },
+    {
+      "recurso": "cuerdas de tiro",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "cuerdas de tiro",
+      "condicion": {
+        "texto": "Si la cuadrilla no viene con camión pluma para levantar el poste caído",
+        "efecto": "ALTERNATIVA",
+        "reemplaza_evidencia": null
+      },
+      "id": "s_976ce7a463c8aac2263b_1",
+      "estado_condicion": "DESCONOCIDA",
+      "reemplaza_a_id": null
+    }
+  ],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

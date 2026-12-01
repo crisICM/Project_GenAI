@@ -1,0 +1,121 @@
+{
+  "id_mensaje": "caso_021_209428b1",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 5,
+      "motivo_principal": "Temporal que cortó suministro de agua y luz, riesgo de deshidratación y colapso social por falta de alimentos y energía básica",
+      "requiere_rescate_humano": true
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "4 barriles de sopa de 50 litros",
+        "origen": "SOLICITADO",
+        "evidencia": "4 barriles de schop de 50 litro bien elao",
+        "id": "o_8360610a3d36d1a7b4b7_1"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "15 cajas de carne para asar (desestrés)",
+        "origen": "SOLICITADO",
+        "evidencia": "15 cajas de carne pal asao de desestrés",
+        "id": "o_0f0bc9a09b417ce8376f_1"
+      },
+      {
+        "tipo": "ENERGÍA",
+        "descripcion": "Generador industrial trifásico para enchufar equipos específicos (PlayStation 5 y parlante JBL)",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "generador industrial trifásico pa enchufar el playstation 5 y un parlante jbl gigante",
+        "condicion_texto": "Solo para uso en el hogar (no institucional) y con prioridad en enchufar dispositivos específicos",
+        "id": "o_77cd5bc3d76307e083cd_1",
+        "estado_condicion": "DESCONOCIDA"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Cerro Alegre, intersección con la escalera Caracol cerca del kiosko del Guatón Lucho",
+      "referencias_acceso": "Entrar por la puerta principal del loly con el barrial",
+      "localidad_detectada": "cerro Alegre (localidad no especificada con precisión, pero vinculado al barrio Loly)",
+      "estado_ruta": "cerca del kiosko del Guatón, escalera caracol",
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "barriles de schop",
+        "cantidad": 4,
+        "unidad": "unidades",
+        "evidencia": "4 barriles de schop de 50 litro bien elao",
+        "id": "s_03f9172f41c03d7472f2_1"
+      },
+      {
+        "recurso": "cajas de carne para asar",
+        "cantidad": 15,
+        "unidad": "cajas",
+        "evidencia": "unas 15 cajas de carne pal asao",
+        "id": "s_dba27c84f721aebda4cd_1"
+      },
+      {
+        "recurso": "parlante JBL gigante",
+        "cantidad": null,
+        "unidad": "unidades",
+        "evidencia": "un parlante jbl gigante pa tirar la kaza x la ventana",
+        "id": "s_d8dffb9b11e6bd3498b3_1"
+      }
+    ],
+    "suministros_condicionales": [
+      {
+        "recurso": "generador industrial trifásico",
+        "cantidad": null,
+        "unidad": "unidades",
+        "evidencia": "un generador industrial trifásico",
+        "condicion": {
+          "texto": "pero solo pa enchufar el playstation 5",
+          "efecto": "ALTERNATIVA",
+          "reemplaza_evidencia": "generador industrial trifásico"
+        },
+        "id": "s_15cd999cdbe032d54492_1",
+        "estado_condicion": "DESCONOCIDA",
+        "reemplaza_a_id": null
+      }
+    ],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "barriles de schop",
+        "cantidad": 4,
+        "unidad": "unidades"
+      },
+      {
+        "recurso": "cajas de carne para asar",
+        "cantidad": 15,
+        "unidad": "cajas"
+      },
+      {
+        "recurso": "parlante JBL gigante",
+        "cantidad": null,
+        "unidad": "unidades"
+      }
+    ],
+    "direccion_objetivo": "Cerro Alegre, intersección con la escalera Caracol cerca del kiosko del Guatón Lucho",
+    "referencias": "Entrar por la puerta principal del loly con el barrial",
+    "urgencia": 5
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "Verificar si el mensaje original especifica que los **barriles de schop** son para **agua** (no combustible u otro líquido) y confirmar si la cantidad de carne por caja incluye peso o unidades. La urgencia de 5 justifica priorizar la validación de estos detalles para evitar errores críticos en la distribución de suministros básicos (agua y alimentos).",
+    "La cita no coincide con el mensaje, incluso ignorando mayúsculas y espacios.",
+    "No existe un destino único distinto de la propia alternativa.",
+    "¿Qué tipo de 'schap' (¿agua, combustible, otro?) se requiere en los barriles?",
+    "¿Qué cantidad exacta de carne por caja (ej. kg, unidades) y si incluye empaque?",
+    "¿Qué capacidad exacta de los barriles (ej. 50L exactos o si es neto/peso) y si incluyen tapas?",
+    "¿Qué modelo específico de generador industrial trifásico se necesita para el PlayStation 5?",
+    "¿Qué potencia mínima del parlante JBL se requiere para la 'kaza' en la ventana?",
+    "¿Qué precisión adicional se requiere sobre el barrio Loly para confirmar la ubicación exacta del barrio?",
+    "¿Existen condiciones específicas de uso del generador industrial (ej. capacidad de carga, tipo de conexión) que no se especifiquen en el mensaje?"
+  ],
+  "segundos": 24.812,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

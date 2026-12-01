@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "palas",
+      "cantidad": 7,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "guantes",
+      "cantidad": 12,
+      "unidad": "pares"
+    }
+  ],
+  "direccion_objetivo": "Revisión Manual",
+  "referencias": "Patio junto al negocio donde la señora prestó el patio la otra vez, subiendo",
+  "urgencia": 2
+}

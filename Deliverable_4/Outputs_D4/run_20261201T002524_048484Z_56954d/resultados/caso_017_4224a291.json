@@ -1,0 +1,75 @@
+{
+  "id_mensaje": "caso_017_4224a291",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": null,
+      "motivo_principal": null,
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Entregar 6 linternas y 10 frazadas a familias en Tomé/Coliumo",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "Me pasaron un pedido de 6 linternas y 10 frazadas",
+        "id": "o_4fc55734a04244b53e22_1"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Revisión Manual",
+      "referencias_acceso": null,
+      "localidad_detectada": "Tomé o Coliumo",
+      "estado_ruta": null,
+      "estado_ubicacion": "AMBIGUA"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "linternas",
+        "cantidad": 6,
+        "unidad": "unidades",
+        "evidencia": "Me pasaron un pedido de 6 linternas",
+        "id": "s_acd9168b353193293b1d_1"
+      },
+      {
+        "recurso": "frazadas",
+        "cantidad": 10,
+        "unidad": "unidades",
+        "evidencia": "y 10 frazadas",
+        "id": "s_362f270e714a8f8381a9_1"
+      }
+    ],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "linternas",
+        "cantidad": 6,
+        "unidad": "unidades"
+      },
+      {
+        "recurso": "frazadas",
+        "cantidad": 10,
+        "unidad": "unidades"
+      }
+    ],
+    "direccion_objetivo": "Revisión Manual",
+    "referencias": null,
+    "urgencia": null
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "El contexto no especifica el **nivel de urgencia** (5–1) ni el **destino concreto** (Tomé o Coliumo) con evidencia clara. Aunque el mensaje original menciona *familias de Tomé* y *frente a una escuela*, no hay confirmación de que dichos bienes sean exclusivos de una localidad o escuela específica. La ambigüedad en el destino y la falta de datos operativos críticos (ej. ruta exacta, escuela) requieren revisión manual para evitar errores en la distribución.",
+    "Confirmar urgencia: el mensaje no permite asignar un nivel.",
+    "Resolver la ubicación ambigua antes de usar el registro.",
+    "¿Si los bienes están destinados a Dichato o Coliumo?",
+    "¿Cuál es el nombre exacto de la escuela frente a la cual se destinan?",
+    "¿Está claro si el destino es Tomé o Coliumo?",
+    "¿Cuál es la escuela exacta frente a la cual se ubican las familias?"
+  ],
+  "segundos": 14.916,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

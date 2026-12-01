@@ -1,0 +1,88 @@
+{
+  "id_mensaje": "caso_019_16f75c1b",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 5,
+      "motivo_principal": "Inundación con personas atrapadas y riesgo de daño por agua",
+      "requiere_rescate_humano": true
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "RESCATE",
+        "descripcion": "Evacuación de dos personas atrapadas por inundación",
+        "origen": "SOLICITADO",
+        "evidencia": "dos personas que no pueden salir por sus propios medios",
+        "id": "o_3ea932de87d2ad874a28_1"
+      },
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Transporte para evacuación",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "No tenemos cómo trasladarnos",
+        "condicion_texto": "sin acceso a vehículos propios",
+        "id": "o_83c66efb73c5a8112276_1",
+        "estado_condicion": "DESCONOCIDA"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "2 frazadas secas",
+        "origen": "SOLICITADO",
+        "evidencia": "2 frazadas secas",
+        "id": "o_44fe726c196cc84aeff7_1"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Tomé Alto",
+      "referencias_acceso": "Casa detrás de la cancha",
+      "localidad_detectada": "Tomé Alto",
+      "estado_ruta": null,
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "ayuda para evacuación",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "Por favor envíen ayuda para evacuarlas",
+        "id": "s_cc224ae46ed2456106f9_1"
+      },
+      {
+        "recurso": "frazádas secas",
+        "cantidad": 2,
+        "unidad": "unidades",
+        "evidencia": "2 frazadas secas",
+        "id": "s_52fd8f1eaf6a2577d80d_1"
+      }
+    ],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "ayuda para evacuación",
+        "cantidad": null,
+        "unidad": null
+      },
+      {
+        "recurso": "frazádas secas",
+        "cantidad": 2,
+        "unidad": "unidades"
+      }
+    ],
+    "direccion_objetivo": "Tomé Alto",
+    "referencias": "Casa detrás de la cancha",
+    "urgencia": 5
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "Confirmar si el transporte solicitado incluye equipos específicos (ej. ambulancia, vehículo adaptado) para garantizar compatibilidad con la evacuación de personas atrapadas.",
+    "La cita no coincide con el mensaje, incluso ignorando mayúsculas y espacios.",
+    "¿Qué tipo de ayuda específica se requiere para la evacuación? ¿Incluye equipos de emergencia, transporte o personal?",
+    "¿Qué tipo de acceso tiene la zona (ej. calle, camino específico) para evaluar rutas de evacuación?"
+  ],
+  "segundos": 16.192,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

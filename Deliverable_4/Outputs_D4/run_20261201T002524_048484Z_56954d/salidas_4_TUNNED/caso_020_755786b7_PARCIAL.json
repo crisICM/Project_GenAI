@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "motosierras",
+      "cantidad": null,
+      "unidad": null
+    },
+    {
+      "recurso": "sacos de arena",
+      "cantidad": 30,
+      "unidad": "sacos"
+    }
+  ],
+  "direccion_objetivo": "Punta de Parra, pasaje de tierra",
+  "referencias": "Sede del garaje donde cayó un pino sobre los cables eléctricos",
+  "urgencia": 5
+}

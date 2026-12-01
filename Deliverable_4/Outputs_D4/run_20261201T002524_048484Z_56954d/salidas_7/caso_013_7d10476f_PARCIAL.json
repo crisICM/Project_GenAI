@@ -1,0 +1,69 @@
+{
+  "urgencia": {
+    "nivel": 3,
+    "motivo_principal": "Reconstrucción de viviendas afectadas por inundaciones",
+    "requiere_rescate_humano": null
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "SUMINISTRO",
+      "descripcion": "Planchas de zinc (8–12 unidades, ~20 m²)",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "Nos sirven entre 8 y 12 planchas de zinc",
+      "condicion_texto": "Medidas exactas pendientes",
+      "id": "o_742a69567e02b37b62c3_1",
+      "estado_condicion": "DESCONOCIDA"
+    },
+    {
+      "tipo": "SUMINISTRO",
+      "descripcion": "Nylon (20 metros)",
+      "origen": "SOLICITADO",
+      "evidencia": "unos 20 metros de nylon",
+      "id": "o_508e7dd70cf8c31f29dd_1"
+    },
+    {
+      "tipo": "SUMINISTRO",
+      "descripcion": "Cinta adhesiva (4 rollos)",
+      "origen": "SOLICITADO",
+      "evidencia": "exactamente 4 rollos de cinta adhesiva",
+      "id": "o_b6dbbfeba6991d12554d_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Rafael, Tomé",
+    "referencias_acceso": "Sede del sector",
+    "localidad_detectada": "Tomé",
+    "estado_ruta": null,
+    "estado_ubicacion": "PARCIAL"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "planchas de zinc",
+      "cantidad": null,
+      "unidad": "piezas",
+      "evidencia": "entre 8 y 12 planchas de zinc",
+      "rango": {
+        "minimo": 8,
+        "maximo": 12
+      },
+      "id": "s_7c79de0d52d78d766c1d_1"
+    },
+    {
+      "recurso": "rollos de cinta adhesiva",
+      "cantidad": 4,
+      "unidad": "unidades",
+      "evidencia": "exactamente 4 rollos de cinta adhesiva",
+      "id": "s_2b4d74ebf36808eaa581_1"
+    },
+    {
+      "recurso": "nylon",
+      "cantidad": 20,
+      "unidad": "metros",
+      "evidencia": "unos 20 metros de nylon",
+      "id": "s_b1b19bafc3bc75f58a13_1"
+    }
+  ],
+  "suministros_condicionales": [],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

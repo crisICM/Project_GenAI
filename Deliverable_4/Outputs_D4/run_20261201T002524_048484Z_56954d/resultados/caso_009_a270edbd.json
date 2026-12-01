@@ -1,0 +1,95 @@
+{
+  "id_mensaje": "caso_009_a270edbd",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 2,
+      "motivo_principal": "Falta de materiales esenciales (frazadas) en sede con retraso de suministro",
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "REPARACION_OBTENCION",
+        "descripcion": "Entregar las 15 frazadas faltantes (24 solicitadas - 9 entregadas)",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "de las 24 frazadas que pedimos nos entregaron 9, faltan las demás",
+        "id": "o_34e589cf472e855494c1_1"
+      },
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Entregar las 6 palas solicitadas",
+        "origen": "SOLICITADO",
+        "evidencia": "Las 6 palas que solicitamos todavía no llegan",
+        "id": "o_d9bd8c3a4194191b92de_1"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Tomé Alto",
+      "referencias_acceso": "Sede de la solicitud, detrás de la cancha",
+      "localidad_detectada": "Tomé Alto",
+      "estado_ruta": null,
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "frazadas",
+        "cantidad": null,
+        "unidad": "unidades",
+        "evidencia": "de las 24 frazadas que pedimos nos entregaron 9, faltan las demás",
+        "id": "s_bce43d6743d63eb0fcfc_1"
+      },
+      {
+        "recurso": "bidones de agua",
+        "cantidad": 10,
+        "unidad": "unidades",
+        "evidencia": "de los 10 bidones de agua de 5 litros llegaron todos",
+        "id": "s_79b1533f086f8fdeaccb_1"
+      },
+      {
+        "recurso": "palas",
+        "cantidad": 6,
+        "unidad": "unidades",
+        "evidencia": "Las 6 palas que solicitamos todavía no llegan",
+        "id": "s_05b9759c2ed48921f2fc_1"
+      }
+    ],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [
+      {
+        "recurso": "agua",
+        "motivo": "YA_RECIBIDO",
+        "evidencia": "agua ya no manden"
+      }
+    ],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "frazadas",
+        "cantidad": null,
+        "unidad": "unidades"
+      },
+      {
+        "recurso": "bidones de agua",
+        "cantidad": 10,
+        "unidad": "unidades"
+      },
+      {
+        "recurso": "palas",
+        "cantidad": 6,
+        "unidad": "unidades"
+      }
+    ],
+    "direccion_objetivo": "Tomé Alto",
+    "referencias": "Sede de la solicitud, detrás de la cancha",
+    "urgencia": 2
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "agente_3: respuesta inválida tras los intentos permitidos: [{'agente': 'agente_3', 'campo': 'errores', 'problema': 'La ruta no corresponde al agente responsable.'}]",
+    "¿Qué condición específica requiere la entrega de las frazadas faltantes para priorizar su distribución?"
+  ],
+  "segundos": 42.736,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

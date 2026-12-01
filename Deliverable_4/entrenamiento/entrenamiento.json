@@ -1,0 +1,27 @@
+{
+  "configuracion": {
+    "base_model": "Aratako/Ministral-3-3B-Instruct-2512-BF16-TextOnly",
+    "revision": "66cf23c626a582dc6255df32a7636d8a5713b97d",
+    "ejemplos": 120,
+    "semilla": 42,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "epochs": 3,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.9.1+cu126"
+  },
+  "perdidas": [
+    {
+      "epoca": 1,
+      "train_loss": 0.2573869843773233
+    },
+    {
+      "epoca": 2,
+      "train_loss": 0.10136059072295514
+    },
+    {
+      "epoca": 3,
+      "train_loss": 0.05149781198172908
+    }
+  ]
+}

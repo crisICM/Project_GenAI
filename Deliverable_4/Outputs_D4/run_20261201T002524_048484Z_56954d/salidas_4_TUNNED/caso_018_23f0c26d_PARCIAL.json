@@ -1,0 +1,22 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "sillas plegables",
+      "cantidad": 20,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "mesones",
+      "cantidad": 3,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "plástico grueso o nylon",
+      "cantidad": 4,
+      "unidad": "metros"
+    }
+  ],
+  "direccion_objetivo": "Sede de la junta de Tomé Alto, frente a la cancha",
+  "referencias": "Patio de la sede",
+  "urgencia": 4
+}

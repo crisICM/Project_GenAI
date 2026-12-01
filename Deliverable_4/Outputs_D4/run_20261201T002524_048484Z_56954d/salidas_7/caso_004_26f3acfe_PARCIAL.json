@@ -1,0 +1,49 @@
+{
+  "urgencia": {
+    "nivel": 4,
+    "motivo_principal": "Riesgo serio por caída de piedras y bloqueo de acceso en zona de deslizamiento",
+    "requiere_rescate_humano": true
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "RESCATE_HUMANO",
+      "descripcion": "Abrir paso para vehículos en zona con riesgo de caída de piedras (deslizamiento)",
+      "origen": "SOLICITADO",
+      "evidencia": "hay piedra cayendo y los furgones no pasan",
+      "id": "o_4cf1b9896c0790517030_1"
+    },
+    {
+      "tipo": "TRANSPORTE_DE_ESCOMBROS",
+      "descripcion": "Sacar escombros del deslizamiento con palas carboneras y bolsas negras",
+      "origen": "SOLICITADO",
+      "evidencia": "necesito minimo unas 5 palas carboneras y bolsas negras grand de consorcio pa sacar los escombros",
+      "id": "o_3ad95e8625e8aed66a89_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Cabros Alhuien",
+    "referencias_acceso": "Puente Fierro frente al taller mecánico viejo, Frutillares Bajo",
+    "localidad_detectada": "Frutillares",
+    "estado_ruta": "AMBIGUA",
+    "estado_ubicacion": "PARCIAL"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "palas carboneras",
+      "cantidad": 5,
+      "unidad": "unidades",
+      "evidencia": "minimo unas 5 palas carboneras",
+      "id": "s_31e92a839b20709a5194_1"
+    },
+    {
+      "recurso": "bolsas negras grand de consorcio",
+      "cantidad": null,
+      "unidad": "unidades",
+      "evidencia": "bolsas negras grand de consorcio pa sacar los escombros k dejo el deslizamiento",
+      "id": "s_37b48a42b0a1cedb4745_1"
+    }
+  ],
+  "suministros_condicionales": [],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

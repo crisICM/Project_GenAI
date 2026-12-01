@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "palas carboneras",
+      "cantidad": 5,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "bolsas negras grand de consorcio",
+      "cantidad": null,
+      "unidad": "unidades"
+    }
+  ],
+  "direccion_objetivo": "Cabros Alhuien",
+  "referencias": "Puente Fierro frente al taller mecánico viejo, Frutillares Bajo",
+  "urgencia": 4
+}

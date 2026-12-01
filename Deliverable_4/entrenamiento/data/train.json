@@ -1,0 +1,842 @@
+[
+  {
+    "id": "a2-001",
+    "mensaje": "La posta de Quilaco se quedó sin baterías para la radio. El auxiliar las recibe en la ventanilla que da al huerto.",
+    "direccion_objetivo": "Quilaco",
+    "referencias_acceso": "Posta, ventanilla que da al huerto",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-002",
+    "mensaje": "¿Queda alguien con un tambor limpio? En Los Sauces esperamos uno en la quesería, justo donde termina el adoquín.",
+    "direccion_objetivo": "Los Sauces",
+    "referencias_acceso": "Quesería donde termina el adoquín",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-003",
+    "mensaje": "Acá en Ñipas el comedor quedó a oscuras; quien traiga focos pregunte por el salón con vitrales pegado al correo.",
+    "direccion_objetivo": "Ñipas",
+    "referencias_acceso": "Salón con vitrales junto al correo",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-004",
+    "mensaje": "De parte de las familias del sector La Greda, en Cunco. Faltan catres. Dejarlos bajo el alero del galpón de esquila.",
+    "direccion_objetivo": "La Greda, Cunco",
+    "referencias_acceso": "Bajo el alero del galpón de esquila",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-005",
+    "mensaje": "Anoto lo que alcanzó a decir por radio: fumigadora manual para Las Cardas, comuna de Coquimbo. Esperan en la explanada de los silos.",
+    "direccion_objetivo": "Las Cardas, Coquimbo",
+    "referencias_acceso": "Explanada de los silos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-006",
+    "mensaje": "Hay tres personas compartiendo una muda en Pitrufquén. Yo estoy en la lavandería comunitaria, por el lado del tendedero, y acá recibo ropa seca.",
+    "direccion_objetivo": "Pitrufquén",
+    "referencias_acceso": "Lavandería comunitaria, por el lado del tendedero",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-007",
+    "mensaje": "Vecis de El Trébol: el agua mojó los colchones del internado. ¿Pueden traer fundas? Les abrimos por el zaguán que tiene azulejos.",
+    "direccion_objetivo": "El Trébol",
+    "referencias_acceso": "Internado, por el zaguán con azulejos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-008",
+    "mensaje": "El vacunatorio en Loncoche necesita conservadoras vacías. Se reciben por el andén de carga hasta mediodía.",
+    "direccion_objetivo": "Loncoche",
+    "referencias_acceso": "Vacunatorio, andén de carga",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-009",
+    "mensaje": "Se cortó la luz otra vez. Traigan pilas al refugio del barrio Nido de Águilas en Salamanca, el que comparte pandereta con la notaría.",
+    "direccion_objetivo": "Nido de Águilas, Salamanca",
+    "referencias_acceso": "Refugio que comparte pandereta con la notaría",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-010",
+    "mensaje": "En la caleta Los Erizos quedan niños sin botas. Pidan que los atiendan en el varadero bajo la grúa amarilla.",
+    "direccion_objetivo": "Caleta Los Erizos",
+    "referencias_acceso": "Varadero bajo la grúa amarilla",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-011",
+    "mensaje": "Seguimos cocinando en Melipeuco para los que quedaron aislados. Si aparece un anafe llévenlo a la cocina del camping, al costado de las duchas.",
+    "direccion_objetivo": "Melipeuco",
+    "referencias_acceso": "Cocina del camping al costado de las duchas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-012",
+    "mensaje": "Se busca una bomba de achique para Chanco. Preguntar en la cooperativa de pescadores; está entre las dos cámaras de frío.",
+    "direccion_objetivo": "Chanco",
+    "referencias_acceso": "Cooperativa de pescadores entre las dos cámaras de frío",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-013",
+    "mensaje": "San Javier, sector Loncomilla. El vivero cedió el invernadero para pasar la noche. Nos urgen aislantes, recibimos en el módulo de policarbonato opaco.",
+    "direccion_objetivo": "Loncomilla, San Javier",
+    "referencias_acceso": "Invernadero del vivero, módulo de policarbonato opaco",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-014",
+    "mensaje": "Van tres horas sin agua en Curacautín. Hay turno para recibir tambores en el patio del sindicato ferroviario.",
+    "direccion_objetivo": "Curacautín",
+    "referencias_acceso": "Patio del sindicato ferroviario",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-015",
+    "mensaje": "Necesitamos enchufes múltiples para el puesto de recarga en Punitaqui. Quedamos en la biblioteca, bajo el letrero de devolución de libros.",
+    "direccion_objetivo": "Punitaqui",
+    "referencias_acceso": "Biblioteca, bajo el letrero de devolución de libros",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-016",
+    "mensaje": "Río Hurtado solicita filtros de agua. Los retira la encargada en la medialuna, en la caseta de los jueces.",
+    "direccion_objetivo": "Río Hurtado",
+    "referencias_acceso": "Caseta de los jueces en la medialuna",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-017",
+    "mensaje": "Desde el barrio Las Lumas, Ancud: ¿habrá un rollo de manguera para el estanque comunitario? Nos pillan en la casona de las tres chimeneas.",
+    "direccion_objetivo": "Las Lumas, Ancud",
+    "referencias_acceso": "Casona de las tres chimeneas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-018",
+    "mensaje": "ATENCIÓN, faltan mascarillas para limpiar hollín en Hualañé. El relevo se junta en el recinto ferial, pabellón de las tejedoras.",
+    "direccion_objetivo": "Hualañé",
+    "referencias_acceso": "Recinto ferial, pabellón de las tejedoras",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-019",
+    "mensaje": "Llamaron del recinto de Pelluhue donde funciona la radio local. Se les moja el transmisor; reciben cubierta impermeable en el balcón del segundo piso.",
+    "direccion_objetivo": "Pelluhue",
+    "referencias_acceso": "Radio local, balcón del segundo piso",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-020",
+    "mensaje": "Ayuda con dos cunas para Puerto Octay. Al llegar al hogar de tránsito timbren en la puerta con mirilla redonda.",
+    "direccion_objetivo": "Puerto Octay",
+    "referencias_acceso": "Hogar de tránsito, puerta con mirilla redonda",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-021",
+    "mensaje": "Dejen las garrafas en calle Arrayán 247, barrio Las Higueras. Toquen el citófono de la izquierda porque el otro se quemó.",
+    "direccion_objetivo": "Calle Arrayán 247, barrio Las Higueras",
+    "referencias_acceso": "Citófono de la izquierda",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-022",
+    "mensaje": "Pasaje Tenca 18. Acá el 18 es el número de la casa, para que el chofer no se pase de largo. Se nos perdió el calefactor.",
+    "direccion_objetivo": "Pasaje Tenca 18",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-023",
+    "mensaje": "Esquina de Dalias con Alerces, en Purranque. Ahí falta una lona para cubrir el pozo. Van a ver un remolque sin ruedas.",
+    "direccion_objetivo": "Dalias con Alerces, Purranque",
+    "referencias_acceso": "Remolque sin ruedas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-024",
+    "mensaje": "Pueden traer los apósitos a Independencia 601, depto. 4. Subir por la escalera exterior porque el hall está cerrado.",
+    "direccion_objetivo": "Independencia 601, depto. 4",
+    "referencias_acceso": "Subir por la escalera exterior; hall cerrado",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-025",
+    "mensaje": "No tengo el número, pero la calle es Los Pellines, en Toltén. Estamos en el único taller de bicicletas con toldo a rayas.",
+    "direccion_objetivo": "Calle Los Pellines, Toltén",
+    "referencias_acceso": "Taller de bicicletas con toldo a rayas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-026",
+    "mensaje": "Km 12 de la ruta del Copihue, bajada del aserradero. Se necesitan cuñas para asegurar un carro.",
+    "direccion_objetivo": "Km 12 de la ruta del Copihue",
+    "referencias_acceso": "Bajada del aserradero",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-027",
+    "mensaje": "Mi batería está al 2%. Faltan vendas en block C, depto. 203 de Villa Las Espigas. Preguntar al conserje por el montacargas.",
+    "direccion_objetivo": "Block C, depto. 203, Villa Las Espigas",
+    "referencias_acceso": "Preguntar al conserje por el montacargas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-028",
+    "mensaje": "Hay que llevar la caja a Parcela 9 del loteo El Avellano. La llave de la reja la tiene el cuidador del primer módulo.",
+    "direccion_objetivo": "Parcela 9, loteo El Avellano",
+    "referencias_acceso": "Pedir la llave de la reja al cuidador del primer módulo",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-029",
+    "mensaje": "La gente de calle Cobre esquina Estaño está sin cocina. Si alguien presta una olla grande que la acerque ahí mismo.",
+    "direccion_objetivo": "Calle Cobre esquina Estaño",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-030",
+    "mensaje": "Pásame una cuerda de 30 metros por favor. La recibo en Avenida Costanera 730 en Corral, por la entrada de proveedores.",
+    "direccion_objetivo": "Avenida Costanera 730, Corral",
+    "referencias_acceso": "Entrada de proveedores",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-031",
+    "mensaje": "Barrio Las Quemas, pasaje Notro. La camioneta puede parar junto al contenedor con lunas pintadas; desde ahí alcanzamos a sacar las cajas.",
+    "direccion_objetivo": "Pasaje Notro, barrio Las Quemas",
+    "referencias_acceso": "Junto al contenedor con lunas pintadas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-032",
+    "mensaje": "Camino Las Rocas sin número, en Fresia. Hay una hilera de neumáticos pintados desde el desvío hasta la casa. ¿Podrán llegar con el colchón?",
+    "direccion_objetivo": "Camino Las Rocas, Fresia",
+    "referencias_acceso": "Seguir la hilera de neumáticos pintados desde el desvío hasta la casa",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-033",
+    "mensaje": "Lo anoté tal cual me dictaron: Los Claveles 39 interior B, Linares. Necesitan una cocinilla esta tarde.",
+    "direccion_objetivo": "Los Claveles 39 interior B, Linares",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-034",
+    "mensaje": "Favor enviar toallas a manzana H, sitio 6, Villa Copihual. Ingresar por el corredor con malla raschel.",
+    "direccion_objetivo": "Manzana H, sitio 6, Villa Copihual",
+    "referencias_acceso": "Ingresar por el corredor con malla raschel",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-035",
+    "mensaje": "Dicen que «las entregas son en San Clemente» pero para esta ronda precisaron calle El Yugo 205, en esa misma comuna. Faltan sacos vacíos.",
+    "direccion_objetivo": "Calle El Yugo 205, San Clemente",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-036",
+    "mensaje": "Necesitamos bidones en la intersección de Naranjos y Ciruelos de Palmilla. La persona que firma está bajo el reloj público.",
+    "direccion_objetivo": "Naranjos con Ciruelos, Palmilla",
+    "referencias_acceso": "Bajo el reloj público",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-037",
+    "mensaje": "En Pencahue hay barro en la entrada del archivo. Para traer la aspiradora entren por el pasillo de los retratos; la mampara de vidrio se trabó.",
+    "direccion_objetivo": "Pencahue",
+    "referencias_acceso": "Archivo, entrar por el pasillo de los retratos; mampara de vidrio trabada",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-038",
+    "mensaje": "Reparto para Queilén: faltan bidones. En la rampa de transbordo esperen la bajamar para cruzar con el carro; si sigue alta, descarguen en el pontón chico.",
+    "direccion_objetivo": "Queilén",
+    "referencias_acceso": "Rampa de transbordo; cruzar con el carro en bajamar o descargar en el pontón chico si la marea sigue alta",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-039",
+    "mensaje": "En El Peumo pedimos botas. Al pabellón se llega por la calle de servicio, la avenida está cerrada por los trabajos.",
+    "direccion_objetivo": "El Peumo",
+    "referencias_acceso": "Pabellón, por la calle de servicio; avenida cerrada por trabajos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-040",
+    "mensaje": "Son de Alto Litre las familias que piden nylon. Pasada la barrera de troncos doblen a la derecha y busquen el domo de lona.",
+    "direccion_objetivo": "Alto Litre",
+    "referencias_acceso": "Pasar la barrera de troncos y doblar a la derecha hasta el domo de lona",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-041",
+    "mensaje": "Faltan coladores en la cocina de Ránquil. Si vienen en auto, déjenlo en el pesaje y sigan caminando por el sendero de durmientes hasta la cocina.",
+    "direccion_objetivo": "Ránquil",
+    "referencias_acceso": "Dejar el auto en el pesaje y seguir a pie por el sendero de durmientes hasta la cocina",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-042",
+    "mensaje": "Perdimos el letrero de la hospedería en La Mostaza. Llevar las sábanas por la bajada pavimentada; la huella ancha termina en una zanja.",
+    "direccion_objetivo": "La Mostaza",
+    "referencias_acceso": "Hospedería, por la bajada pavimentada; evitar la huella ancha que termina en una zanja",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-043",
+    "mensaje": "En Futaleufú necesitamos dos linternas en el hangar. Si hay viento cierran el portón corredizo; en ese caso avisen por la garita y les abren al costado.",
+    "direccion_objetivo": "Futaleufú",
+    "referencias_acceso": "Hangar; si cierran el portón corredizo por viento, avisar en la garita para que abran al costado",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-044",
+    "mensaje": "Para llegar con el botiquín a Los Coligües entren desde el sur hasta el mural de peces. Por el norte sigue anegado aunque en el mapa salga transitable.",
+    "direccion_objetivo": "Los Coligües",
+    "referencias_acceso": "Entrar desde el sur hasta el mural de peces; acceso norte anegado",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-045",
+    "mensaje": "En Curarrehue hay que acercar una radio al puesto forestal. Crucen la pasarela de tablas uno por uno. La pasarela metálica lleva a otro predio.",
+    "direccion_objetivo": "Curarrehue",
+    "referencias_acceso": "Puesto forestal, cruzar de a uno por la pasarela de tablas; evitar la metálica",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-046",
+    "mensaje": "El sector Mirador del Viento quedó aislado. Para entregar los chalecos, avancen hasta la baliza, allí transborden a la lancha que va al embarcadero comunitario.",
+    "direccion_objetivo": "Mirador del Viento",
+    "referencias_acceso": "Transbordar en la baliza a la lancha del embarcadero comunitario",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-047",
+    "mensaje": "Máfil necesita recambio de pañales en la guardería. Quedó habilitado el acceso de coches por la pérgola; la puerta de la calle no abre.",
+    "direccion_objetivo": "Máfil",
+    "referencias_acceso": "Guardería, entrar por la pérgola; puerta de la calle cerrada",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-048",
+    "mensaje": "En Rauco nos falta gas en el horno solidario. Por altura el camión no cabe en el túnel: rodeen la viña por el ripio hasta el horno.",
+    "direccion_objetivo": "Rauco",
+    "referencias_acceso": "Horno solidario; rodear la viña por el ripio, el camión no cabe en el túnel",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-049",
+    "mensaje": "Nos anotaron primero en San Rosendo. La vecina leyó mal: es en Laja, al pie de la torre de enfriamiento. Ahí hacen falta guantes.",
+    "direccion_objetivo": "Laja",
+    "referencias_acceso": "Al pie de la torre de enfriamiento",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-050",
+    "mensaje": "Actualizo la entrega en El Maitenal: dejamos la lechería porque entró agua. Recibimos ahora en el secador de granos por el patio de servicio. Las mantas todavía sirven.",
+    "direccion_objetivo": "El Maitenal",
+    "referencias_acceso": "Secador de granos, por el patio de servicio",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-051",
+    "mensaje": "Olviden el 88 que les mandé. La plancha de terciado va a calle Brezo 38 en Yumbel. Es la vivienda con un bote colgado del techo.",
+    "direccion_objetivo": "Calle Brezo 38, Yumbel",
+    "referencias_acceso": "Vivienda con un bote colgado del techo",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-052",
+    "mensaje": "Audio 1: el generador iba al vivero en Purén. Audio 2: seguimos en Purén, pero nos movimos al semillero, oficina con cortina de cuentas. Traigan el generador allá.",
+    "direccion_objetivo": "Purén",
+    "referencias_acceso": "Semillero, oficina con cortina de cuentas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-053",
+    "mensaje": "Ya conseguimos los baldes para la cuadrilla de Pichidegua; sigue pendiente el agua para Placilla. En esa última localidad esperen junto a la balanza de uva.",
+    "direccion_objetivo": "Placilla",
+    "referencias_acceso": "Junto a la balanza de uva",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-054",
+    "mensaje": "Les llegó el mensaje viejo con calle Esparto 41. Corrijo SOLO el nombre de la calle, el número está bien: es Espino, en la comuna de Ninhue. Todavía faltan pilas.",
+    "direccion_objetivo": "Calle Espino 41, Ninhue",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-055",
+    "mensaje": "Pensábamos pedir traslado desde Calbuco. Ya nos trasladaron a Maullín; aquí faltan toallas en el camarín que está bajo las graderías.",
+    "direccion_objetivo": "Maullín",
+    "referencias_acceso": "Camarín bajo las graderías",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-056",
+    "mensaje": "El primer mapa indicaba parcela 7 del loteo Lucero. La secretaria verificó en el padrón y corresponde a la 17, mismo loteo. Que llegue ahí el estanque.",
+    "direccion_objetivo": "Parcela 17, loteo Lucero",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-057",
+    "mensaje": "El temporal cerró la galería en Malloa. Seguimos necesitando las cajas, ahora repártanlas en el pasillo de la hostería que está junto al palomar.",
+    "direccion_objetivo": "Malloa",
+    "referencias_acceso": "Pasillo de la hostería junto al palomar",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-058",
+    "mensaje": "En La Higuera les pedimos radios y mascarillas. Las radios ya aparecieron; las mascarillas sí tráiganlas al puesto veterinario por la recepción de animales.",
+    "direccion_objetivo": "La Higuera",
+    "referencias_acceso": "Puesto veterinario, recepción de animales",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-059",
+    "mensaje": "De Las Vertientes salió ayer el pedido, pero se trasladó toda la familia a El Radal. No cambiaron los insumos. En El Radal busquen la casa de tejuelas con dos veletas.",
+    "direccion_objetivo": "El Radal",
+    "referencias_acceso": "Casa de tejuelas con dos veletas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-060",
+    "mensaje": "Mandé dos ubicaciones por error. La primera, Chépica, era la de mi hermano. Confirmo Lolol para el reparto de guateros; los recibirá el jardinero del cementerio en la oficina de flores.",
+    "direccion_objetivo": "Lolol",
+    "referencias_acceso": "Oficina de flores del cementerio",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-061",
+    "mensaje": "Desde Peralillo cargamos el furgón, pero los filtros hacen falta en Marchigüe. Entregar en la copa de agua, por el cierro de listones.",
+    "direccion_objetivo": "Marchigüe",
+    "referencias_acceso": "Copa de agua, por el cierro de listones",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-062",
+    "mensaje": "Trabajo en Victoria, ahí firmo los correos. Lo que estoy pidiendo es combustible para el refugio de Traiguén, en el patio techado con policarbonato.",
+    "direccion_objetivo": "Traiguén",
+    "referencias_acceso": "Patio techado con policarbonato del refugio",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-063",
+    "mensaje": "¿Alguien que viaje de Lebu a Cañete? Llevo un rollo de plástico y me falta otro para las familias de Cañete que esperan en el horno de ladrillos.",
+    "direccion_objetivo": "Cañete",
+    "referencias_acceso": "Horno de ladrillos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-064",
+    "mensaje": "El chofer hace noche en Collipulli. Mañana hay que reponer agua en Ercilla. Pongo el dato del chofer por logística, el estanque que hay que llenar está en la cancha de rayuela.",
+    "direccion_objetivo": "Ercilla",
+    "referencias_acceso": "Estanque en la cancha de rayuela",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-065",
+    "mensaje": "Me conecto desde Chaitén porque hay señal. En Villa Bruma me encargaron pedir cartón para tapar las ventanas del albergue. Se recibe por la cocina de ese albergue.",
+    "direccion_objetivo": "Villa Bruma",
+    "referencias_acceso": "Cocina del albergue",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-066",
+    "mensaje": "La muni de Angol presta carretillas. El flete que nos falta tiene que llegar a Los Sauces, al patio del molino de harina, que es donde se desarmó el terraplén.",
+    "direccion_objetivo": "Los Sauces",
+    "referencias_acceso": "Patio del molino de harina",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-067",
+    "mensaje": "Mi perfil dice La Unión. Me mudé hace meses y el colchón lo necesito acá en Paillaco; puedo salir al lavadero común si llaman.",
+    "direccion_objetivo": "Paillaco",
+    "referencias_acceso": "Lavadero común",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-068",
+    "mensaje": "Mandaron cajas para Santa Juana desde Nacimiento. En Santa Juana aún faltan clavos para las mediaguas de la feria ganadera; los recibe la caseta de remates.",
+    "direccion_objetivo": "Santa Juana",
+    "referencias_acceso": "Feria ganadera, caseta de remates",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-069",
+    "mensaje": "Tengo una camioneta en Cabrero. Además me pidieron un botiquín en Monte Águila; si alguien lo lleva, en el club de bochas lo pueden recibir.",
+    "direccion_objetivo": "Monte Águila",
+    "referencias_acceso": "Club de bochas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-070",
+    "mensaje": "Los del depósito en Caldera ya entregaron todo. El pedido que sigue abierto es el de Chañaral: sacos para el puesto sanitario instalado junto al espigón.",
+    "direccion_objetivo": "Chañaral",
+    "referencias_acceso": "Puesto sanitario junto al espigón",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-071",
+    "mensaje": "No alcanzo a ir desde Quintero, por eso aviso por acá. Para las familias en Puchuncaví urge un termo. Se puede dejar en el corredor del edificio de telégrafos.",
+    "direccion_objetivo": "Puchuncaví",
+    "referencias_acceso": "Corredor del edificio de telégrafos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-072",
+    "mensaje": "Mi hijo está en Coelemu y me está transcribiendo. Yo pido velas para Guarilihue donde estamos refugiados. Vengan al salón parroquial, mesa de inscripciones.",
+    "direccion_objetivo": "Guarilihue",
+    "referencias_acceso": "Mesa de inscripciones del salón parroquial",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-073",
+    "mensaje": "Tenemos cuerdas para prestar en Fresia. Las podemos llevar donde nos indiquen; por ahora nadie ha confirmado que las necesite.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-074",
+    "mensaje": "En Licantén organicé una lista de conductores voluntarios. Si más adelante alguien necesita traslado coordinamos por teléfono.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-075",
+    "mensaje": "Desde Chonchi, aviso que nos sobra una cocina a gas. Quien tenga un destino para ella me escribe y arreglamos.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-076",
+    "mensaje": "Reenvío el agradecimiento de Putaendo. Los dos calefactores llegaron, se instalaron y queda cerrado el pedido. No programen otro viaje.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-077",
+    "mensaje": "Quedaban tres pendientes en el pizarrón de Catemu, pero esta mañana llegaron las tres cunas. Favor borrar el anuncio.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-078",
+    "mensaje": "En Nueva Imperial fue el corte del martes. El albergue cerró ayer y ya devolvimos las colchonetas. Lo cuento para que actualicen su registro.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-079",
+    "mensaje": "A quienes se apuntaron para Las Vizcachas: suspendida la colecta, conseguimos todo por convenio. El afiche aún circula con nuestra dirección antigua.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-080",
+    "mensaje": "Publicamos fotos de la colecta de Tiltil. Son de la semana pasada, ya se repartió hasta el último saco. Este mensaje es solo el balance.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-081",
+    "mensaje": "Podemos prestar seis jaulas desde el criadero de San Pablo. De momento solo estamos anotando qué cosas podemos ofrecer si ocurre otra crecida.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-082",
+    "mensaje": "El llamado por el galpón de Quillón se duplicó. Confirmé recién que el único encargo quedó entregado; borren ambas fichas.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-083",
+    "mensaje": "Vecinas, ¿se acuerdan del rescate en Alhué? Comparto la noticia porque sale la cuadrilla. Todas las familias volvieron a casa y el operativo terminó.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-084",
+    "mensaje": "¿Dónde harán falta frazadas? En mi negocio de Hualaihué puedo donar varias, todavía no me dicen a quién llevárselas.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-085",
+    "mensaje": "Manden una batería de radio. Estoy en la casilla con una antena hecha de dos tubos, entre los corrales. No veo ningún letrero de calle.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Casilla con antena de dos tubos, entre los corrales",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-086",
+    "mensaje": "Ayúdennos con carbón seco porfa. Del camino grande sale una huella, la segunda a mano izquierda; ahí hay un cobertizo con sacos en la ventana.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Segunda huella a la izquierda desde el camino grande, cobertizo con sacos en la ventana",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-087",
+    "mensaje": "No tengo cómo compartir ubicación. Busquen el quincho que tiene medio techo transparente, atrás del lavadero; necesitamos fósforos.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Quincho de techo parcialmente transparente detrás del lavadero",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-088",
+    "mensaje": "Alguien que acerque una linterna al cuidador. Lo único que sé es que está en la caseta enterrada a medias, abajo de los cables del andarivel.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Caseta semienterrada bajo los cables del andarivel",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-089",
+    "mensaje": "Hola vengo saliendo a pedir ayuda, acá no hay nombres de calle. Estamos en el pabellón del medio, al lado del mosaico del pez espada.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Pabellón del medio junto al mosaico del pez espada",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-090",
+    "mensaje": "Piden dos palanganas. La señora se orienta por el silbato de la fábrica: hay que pasar su chimenea y buscar una cortina de totora.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Pasar la chimenea de la fábrica y buscar la cortina de totora",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-091",
+    "mensaje": "Quedamos varios sin muda seca. El audio dice «en la salita donde pesan a las guaguas, por la puerta que tiene una cigüeña». Ahí reciben.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Sala donde pesan a las guaguas, puerta con una cigüeña",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-092",
+    "mensaje": "La camioneta del taller quedó en pana y necesitamos una gata. Nos ven al final de la hilera de álamos, junto al carro volcado. Ni idea del kilómetro.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Al final de la hilera de álamos, junto al carro volcado",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-093",
+    "mensaje": "Traigan cinta para la gotera al último vagón que usan de refugio, el que tiene ruedas dibujadas en la ventana. Eso es todo lo que me explicaron.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Último vagón usado como refugio, con ruedas dibujadas en la ventana",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-094",
+    "mensaje": "Nos piden linóleo para que no gateen en tierra. Dónde: al fondo de una multitienda cerrada, pasando los probadores. No anotaron la sucursal.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "Al fondo de una multitienda cerrada, pasando los probadores",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-095",
+    "mensaje": "Necesitamos agua y cucharas. No logré mandar mi ubicación; estoy tratando de conseguirla.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-096",
+    "mensaje": "¿Pueden enviar una radio de repuesto? Se cortó el audio justo cuando iba a dictar las señas. En cuanto llame las mando.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-097",
+    "mensaje": "Me llegaron dos fichas con el mismo pedido de guantes. Una dice Nancagua y otra Palmilla; nadie sabe cuál es la correcta. Ambas describen un pabellón con ventanas ovaladas.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Pabellón con ventanas ovaladas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-098",
+    "mensaje": "La nota de voz dice algo que puede ser «El Risco» o «El Rastro». Hay que llevar la bomba al cobertizo de las poleas, eso sí quedó claro.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Cobertizo de las poleas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-099",
+    "mensaje": "Pasaje Lúcuma 14 o 40, no se oye el número y en ambos hay gente esperando. Me dicen que verifique antes de mandar los catres.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-100",
+    "mensaje": "Uno de los turnos anotó Quellón, el otro Dalcahue para los mismos bidones. No hay confirmación ni señas adicionales.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-101",
+    "mensaje": "La hoja quedó corrida: el pedido de lonas puede ser para Villa Juncal o para Villa Nidal. El chofer recuerda que le señalaron una pandereta con rombos.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Pandereta con rombos",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-102",
+    "mensaje": "Transcribo a medias. Piden un inversor en el km 6 o en el 16 del camino Los Tilos. No hay forma de distinguirlo en el audio; es donde se acaba el cerco de mimbre.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Donde termina el cerco de mimbre",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-103",
+    "mensaje": "Aparece loteo Los Quillayes y también loteo Los Maitenes en el comprobante para un solo generador. Los voluntarios no lograron validar a cuál ir.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-104",
+    "mensaje": "Dos operadores discrepan con la entrega de vendas: uno entendió Punucapa y el otro Curiñanco. Ambos oyeron «mesón del dispensario».",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Mesón del dispensario",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-105",
+    "mensaje": "¿Era en barrio La Trenza o barrio Las Trenzas? Son sectores distintos y falta confirmar dónde esperan la silla de ruedas. Dijeron junto a la bomba de bencina.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": "Junto a la bomba de bencina",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-106",
+    "mensaje": "Necesitan una manta en calle Laurel. Hay dos calles Laurel en el registro, una en Retiro y otra en Parral; la familia no especificó cuál.",
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-107",
+    "mensaje": "En Vichuquén pedimos desinfectante. Aún no puedo mandar más señas. Son seis envases si alcanza.",
+    "direccion_objetivo": "Vichuquén",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-108",
+    "mensaje": "La ambulancia ya se fue. Para la gente que se quedó en Chaitén seguimos pidiendo calcetines térmicos. Puedo confirmar el sector después.",
+    "direccion_objetivo": "Chaitén",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-109",
+    "mensaje": "Se necesitan toldos plegables para Lanco. Dicen que pueden ir sin sus fundas. Es toda la información disponible.",
+    "direccion_objetivo": "Lanco",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-110",
+    "mensaje": "Faltan contenedores limpios en la población Los Dedales de Osorno. Se mojaron los que teníamos y mañana llegan más familias.",
+    "direccion_objetivo": "Población Los Dedales, Osorno",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-111",
+    "mensaje": "En Villarrica llevamos dos días usando el mismo cable de carga. ¿Algún cargador portátil? Se agotó el de respaldo.",
+    "direccion_objetivo": "Villarrica",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-112",
+    "mensaje": "Nos urgen pecheras en el sector Las Gredillas para el grupo que cocina. Yo coordiné la compra desde Ovalle pero las pecheras son para ese sector.",
+    "direccion_objetivo": "Las Gredillas",
+    "referencias_acceso": null,
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-113",
+    "mensaje": "Falta un rollo de tela en el Teatro Municipal de Illapel para separar los catres. La entrada se hace por boletería.",
+    "direccion_objetivo": "Illapel",
+    "referencias_acceso": "Teatro Municipal, entrada por boletería",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-114",
+    "mensaje": "cauros kedamos en la placita de los aromos en perquenco, pegaito al monolito con letras doradas. si pillan una tarp o lona aki la resibimos",
+    "direccion_objetivo": "Perquenco",
+    "referencias_acceso": "Placita de los Aromos, junto al monolito con letras doradas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-115",
+    "mensaje": "Cerraron la sala de espera de Llay-Llay. El mismo consultorio habilitó el vacunatorio para recibir las botellas que faltan; entren por la rampa de sillas.",
+    "direccion_objetivo": "Llay-Llay",
+    "referencias_acceso": "Vacunatorio del consultorio, entrada por la rampa de sillas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-116",
+    "mensaje": "No es pa tanto dicen, pero seguimos sin dónde secar ropa en Lumaco. ¿Traen cordel al gimnasio? Atrás están las argollas, entren por ese lado.",
+    "direccion_objetivo": "Lumaco",
+    "referencias_acceso": "Gimnasio, entrar por atrás donde están las argollas",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-117",
+    "mensaje": "Me anotan 4 focos para la bodega de la comparsa en Andacollo. Es para el ensayo del viernes, se reciben en el cuarto de los tambores.",
+    "direccion_objetivo": "Andacollo",
+    "referencias_acceso": "Bodega de la comparsa, cuarto de los tambores",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-118",
+    "mensaje": "turno noche / sector Las Toscas, comuna de Mulchén / faltan capas de agua / punto: balancín de carga, cruzando el patio de hormigón.",
+    "direccion_objetivo": "Las Toscas, Mulchén",
+    "referencias_acceso": "Balancín de carga, cruzando el patio de hormigón",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-119",
+    "mensaje": "Aviso del turno de las seis. En la radio repitieron que el acopio de Requínoa se quedó corto, pero yo estoy ahí contando y tenemos de sobra. Son las familias de Quinta de Tilcoco las que llamaron por pañales. Les prestaron el comedor de temporeros para recibirlos. La puerta junto a los baños la clausuraron por una filtración; entrando al predio por el arco de parras, sigan hasta el mesón que da al estacionamiento.",
+    "direccion_objetivo": "Quinta de Tilcoco",
+    "referencias_acceso": "Comedor de temporeros; entrar por el arco de parras y seguir hasta el mesón que da al estacionamiento; puerta junto a los baños clausurada",
+    "origen": "sintético"
+  },
+  {
+    "id": "a2-120",
+    "mensaje": "Hola, ayer mandé al grupo el pedido de bolsas para el cine de Gorbea. Nos dejaron suficientes en el cine y alcanzó para repartir a todos los vecinos de esa cuadra. En cambio en la población El Canelo de la misma comuna todavía necesitan secar dos piezas. Para prestarles un ventilador industrial vayan al lavadero municipal. Tiene dos alas iguales; atienden en la que tiene una rosa de los vientos pintada en el muro.",
+    "direccion_objetivo": "Población El Canelo, Gorbea",
+    "referencias_acceso": "Lavadero municipal, ala con una rosa de los vientos pintada en el muro",
+    "origen": "sintético"
+  }
+]

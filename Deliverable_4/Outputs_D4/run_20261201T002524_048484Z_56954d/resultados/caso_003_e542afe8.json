@@ -1,0 +1,92 @@
+{
+  "id_mensaje": "caso_003_e542afe8",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 5,
+      "motivo_principal": "Falta crítica de agua para 9 personas en riesgo por inundación",
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Transporte de agua para 9 personas (6 adultos + 3 niños) por 48 horas",
+        "origen": "SOLICITADO",
+        "evidencia": "calculen lo básico para aguantar 48 horas más",
+        "id": "o_e98bfbe370dc6d8a4852_1"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "Pañales de talla grande (verde) para niños",
+        "origen": "SOLICITADO",
+        "evidencia": "pañales traigan pañales chicos no que ya no le quedan de esos son talla grande de los verdes",
+        "id": "o_b4692c41c5dcb7c74c78_1"
+      },
+      {
+        "tipo": "REPARACION_INFRAESTRUCTURA",
+        "descripcion": "Evaluación de estabilidad de la ",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "si ven que la pirca aguanta no manden sacos pero si cede vamos a necesitar palas",
+        "condicion_texto": "necesidad de refuerzo estructural si la estructura se desploma",
+        "id": "o_fb65317f3789ad29c440_1",
+        "estado_condicion": "DESCONOCIDA"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Cerro Estanque, Pasaje 2, fondo donde estaban los estanques de fierro de Essbio",
+      "referencias_acceso": "Pasaje 2, fondo del sector donde se ubicaban los estanques de fierro de Essbio",
+      "localidad_detectada": null,
+      "estado_ruta": "Pasaje 2 al fondo",
+      "estado_ubicacion": "AMBIGUA"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "agua",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "calculen lo básico para aguantar 48 horas más",
+        "id": "s_309dde2c1541b65e1316_1"
+      },
+      {
+        "recurso": "pañales de talla grande, verdes",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "pañales traigan no espera pañales chicos no que ya no le quedan de esos son talla grande de los verdes",
+        "id": "s_132e72e1d406eab6d9af_1"
+      }
+    ],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "agua",
+        "cantidad": null,
+        "unidad": null
+      },
+      {
+        "recurso": "pañales de talla grande, verdes",
+        "cantidad": null,
+        "unidad": null
+      }
+    ],
+    "direccion_objetivo": "Cerro Estanque, Pasaje 2, fondo donde estaban los estanques de fierro de Essbio",
+    "referencias": "Pasaje 2, fondo del sector donde se ubicaban los estanques de fierro de Essbio",
+    "urgencia": 5
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "La **ubicación** en el contexto está marcada como 'AMBIGUA' pero no se especifica si el **Pasaje 3** o el **Pasaje 2** es el objetivo. El mensaje original menciona ambos (Pasaje 3 y Pasaje 2 al fondo), lo que genera ambigüedad en la ruta exacta. Se requiere confirmar si el destino es el **Pasaje 2 al fondo** (donde están los estanques viejos de fierro de Essbio) o si hay otro punto de referencia adicional no mencionado en el texto. Esto afecta la logística de entrega y la precisión de la ubicación.",
+    "La cita no coincide con el mensaje, incluso ignorando mayúsculas y espacios.",
+    "Resolver la ubicación ambigua antes de usar el registro.",
+    "¿Cantidad exacta de agua necesaria para 6 adultos y 3 niños durante 48 horas?",
+    "¿Cantidad exacta de pañales verdes de talla grande necesarios para 6 adultos?",
+    "¿Incluir palas en el pedido (evidencia de necesidad específica)?",
+    "¿Qué es exactamente la 'pirca' mencionada y cómo se evalúa su estabilidad?",
+    "¿Qué tipo de palas se requieren para el refuerzo estructural?"
+  ],
+  "segundos": 20.21,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

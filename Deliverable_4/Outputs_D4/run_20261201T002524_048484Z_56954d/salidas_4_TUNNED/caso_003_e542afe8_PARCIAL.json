@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "agua",
+      "cantidad": null,
+      "unidad": null
+    },
+    {
+      "recurso": "pañales de talla grande, verdes",
+      "cantidad": null,
+      "unidad": null
+    }
+  ],
+  "direccion_objetivo": "Cerro Estanque, Pasaje 2, fondo donde estaban los estanques de fierro de Essbio",
+  "referencias": "Pasaje 2, fondo del sector donde se ubicaban los estanques de fierro de Essbio",
+  "urgencia": 5
+}

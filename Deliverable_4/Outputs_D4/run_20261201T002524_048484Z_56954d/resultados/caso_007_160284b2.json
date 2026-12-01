@@ -1,0 +1,105 @@
+{
+  "id_mensaje": "caso_007_160284b2",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 3,
+      "motivo_principal": "Adultos mayores postrados requieren atención básica de higiene y suministro de agua para evitar riesgos de salud",
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "Mudas de pañales completas para 8 adultos mayores (3 días)",
+        "origen": "SOLICITADO",
+        "evidencia": "requieren mudas de pañales completas para al menos tres días",
+        "id": "o_d3d9a8a1d9c6062fbc94_1"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "Agua para beber (25 personas, 2 litros/día/persona)",
+        "origen": "SOLICITADO",
+        "evidencia": "calculen un consumo mínimo de 2 litros diarios por persona para 25 personas",
+        "condicion_texto": "hasta que baje el caudal del estero",
+        "id": "o_07432d6e31b999e12d3e_1",
+        "estado_condicion": "DESCONOCIDA"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Sede vecinal de Cocholgue, dos curvas después del almacén cerrado en 2023 por la quebrada vieja",
+      "referencias_acceso": "Sede antigua de la cancha, antes de la nueva",
+      "localidad_detectada": "Cocholgue",
+      "estado_ruta": "subiendo por quebrada vieja",
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "pañales completos",
+        "cantidad": 24,
+        "unidad": "pañales",
+        "evidencia": "8 adultos mayores postrados que requieren mudas de pañales completas para al menos tres días",
+        "id": "s_06309433d4cb3608b503_1"
+      },
+      {
+        "recurso": "agua para beber",
+        "cantidad": 50,
+        "unidad": "litros",
+        "evidencia": "calculen un consumo mínimo de 2 litros diarios por persona para unas 25 personas que tenemos resguardadas hasta que baje el caudal del estero",
+        "calculo": {
+          "tipo": "PRODUCTO",
+          "operandos": [
+            25,
+            2
+          ],
+          "unidad_resultado": "litros",
+          "evidencia": "2 litros diarios por persona para 25 personas"
+        },
+        "id": "s_6f5216492eefb4e7eee1_1"
+      }
+    ],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": [
+      {
+        "herramienta": "calculadora",
+        "id_destino": "s_6f5216492eefb4e7eee1_1",
+        "tipo": "PRODUCTO",
+        "operandos": [
+          25,
+          2
+        ],
+        "unidad_resultado": "litros",
+        "evidencia": "2 litros diarios por persona para 25 personas",
+        "estado": "OK",
+        "resultado": 50
+      }
+    ]
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "pañales completos",
+        "cantidad": 24,
+        "unidad": "pañales"
+      },
+      {
+        "recurso": "agua para beber",
+        "cantidad": null,
+        "unidad": "litros"
+      }
+    ],
+    "direccion_objetivo": "Sede vecinal de Cocholgue, dos curvas después del almacén cerrado en 2023 por la quebrada vieja",
+    "referencias": "Sede antigua de la cancha, antes de la nueva",
+    "urgencia": 3
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "La cita no coincide con el mensaje, incluso ignorando mayúsculas y espacios.",
+    "La acción no coincide con los cálculos solicitados.",
+    "¿Qué tamaño o cantidad específica de pañales se requiere para cada adulto mayor (ej. pañales de 1, 2, 3 tallas)?",
+    "¿Qué tipo de pañales completos se requieren (capacidad, frecuencia) para 8 adultos mayores postrados?",
+    "¿Existen condiciones específicas del estero (ej. calidad del agua) que afecten el suministro de agua?"
+  ],
+  "segundos": 18.39,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

@@ -1,0 +1,17 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "linternas",
+      "cantidad": 6,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "frazadas",
+      "cantidad": 10,
+      "unidad": "unidades"
+    }
+  ],
+  "direccion_objetivo": "Revisión Manual",
+  "referencias": null,
+  "urgencia": null
+}

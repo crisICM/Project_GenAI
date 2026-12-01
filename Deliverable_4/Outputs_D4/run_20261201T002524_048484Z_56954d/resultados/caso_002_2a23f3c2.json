@@ -1,0 +1,157 @@
+{
+  "id_mensaje": "caso_002_2a23f3c2",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": 3,
+      "motivo_principal": "Alojamiento y alimentación de familias en situación de vulnerabilidad con recursos limitados",
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Disponibilidad de 3 camionetas para faenas de despeje",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "3 camionetas de vecinos disponibles",
+        "id": "o_7afe756b91ef61dadaed_1"
+      },
+      {
+        "tipo": "TRANSPORTE",
+        "descripcion": "Transporte de 17 personas (incluyendo niños) con recursos limitados",
+        "origen": "REQUIERE_EVALUACION",
+        "evidencia": "4 familias completas (17 personas) con necesidad de transporte",
+        "id": "o_93e198dc8f69aa95a5bc_1"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "50 litros de bencina de 93 para vehículos",
+        "origen": "SOLICITADO",
+        "evidencia": "Falta 50 litros de bencina de 93",
+        "id": "o_47fb0a49b3bb1c801fda_1"
+      },
+      {
+        "tipo": "ACOGIDA",
+        "descripcion": "Colchonetas y raciones de desayuno/almuerzo para 17 personas",
+        "origen": "SOLICITADO",
+        "evidencia": "Falta colchonetas y raciones para 17 personas (5 niños)",
+        "id": "o_46e03ddf757847129fd8_1"
+      },
+      {
+        "tipo": "SUMINISTRO",
+        "descripcion": "Víveres secos y termos para 17 personas (por falta de gas)",
+        "origen": "SOLICITADO",
+        "evidencia": "Necesidad de víveres secos y termos si no hay gas para cocinar",
+        "condicion_texto": "Solo si persiste corte de energía por Carabineros",
+        "id": "o_32e7f4a531f6dcffc7d4_1",
+        "estado_condicion": "DESCONOCIDA"
+      }
+    ],
+    "ubicacion": {
+      "direccion_objetivo": "Escuela Gabriela Mistral, Bellavista",
+      "referencias_acceso": "Rotonda norte; si está abierta, llevar comida caliente; si está bloqueada por Carabineros, llevar víveres secos y termos",
+      "localidad_detectada": "Bellavista",
+      "estado_ruta": null,
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [
+      {
+        "recurso": "bencina de 93",
+        "cantidad": 50,
+        "unidad": "litros",
+        "evidencia": "faltan 50 litros de bencina de 93",
+        "id": "s_6d679ccbb66f223719f2_1"
+      },
+      {
+        "recurso": "colchonetas",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "sin colchonetas para 17 personas (4 familias completas)",
+        "id": "s_74451f5ac3cbb97781bd_1"
+      },
+      {
+        "recurso": "raciones de desayuno",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "raciones de desayuno/almuerzo para 17 personas",
+        "id": "s_83a085ddcdc3d6c65a9a_1"
+      }
+    ],
+    "suministros_condicionales": [
+      {
+        "recurso": "raciones de almuerzo",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "raciones de desayuno/almuerzo para 17 personas",
+        "condicion": {
+          "texto": "si logran habilitar el paso por la rotonda norte envíen la comida caliente lista para repartir",
+          "efecto": "AGREGAR",
+          "reemplaza_evidencia": null
+        },
+        "id": "s_c458fe027a2befa67764_1",
+        "estado_condicion": "DESCONOCIDA",
+        "reemplaza_a_id": null
+      },
+      {
+        "recurso": "víveres secos",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "si sigue cortado por Carabineros traigan solo víveres secos",
+        "condicion": {
+          "texto": "si sigue cortado por Carabineros",
+          "efecto": "AGREGAR",
+          "reemplaza_evidencia": null
+        },
+        "id": "s_27f657689108cb6ed673_1",
+        "estado_condicion": "DESCONOCIDA",
+        "reemplaza_a_id": null
+      },
+      {
+        "recurso": "termos",
+        "cantidad": null,
+        "unidad": null,
+        "evidencia": "traigan solo víveres secos y termos porque no tenemos gas para cocinar acá",
+        "condicion": {
+          "texto": "si sigue cortado por Carabineros",
+          "efecto": "AGREGAR",
+          "reemplaza_evidencia": null
+        },
+        "id": "s_506ee5ee4efd1287f7df_1",
+        "estado_condicion": "DESCONOCIDA",
+        "reemplaza_a_id": null
+      }
+    ],
+    "exclusiones_detectadas": [],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [
+      {
+        "recurso": "bencina de 93",
+        "cantidad": 50,
+        "unidad": "litros"
+      },
+      {
+        "recurso": "colchonetas",
+        "cantidad": null,
+        "unidad": null
+      },
+      {
+        "recurso": "raciones de desayuno",
+        "cantidad": null,
+        "unidad": null
+      }
+    ],
+    "direccion_objetivo": "Escuela Gabriela Mistral, Bellavista",
+    "referencias": "Rotonda norte; si está abierta, llevar comida caliente; si está bloqueada por Carabineros, llevar víveres secos y termos",
+    "urgencia": 3
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "Falta confirmar si la **urgencia** de los víveres secos y termos (condición por corte de energía) debe considerarse como **3 (necesidad básica activa estable)** o **5 (peligro inmediato para personas)**. El mensaje original menciona explícitamente que **no hay gas para cocinar**, lo que implica una **urgencia crítica** por riesgo de exposición a condiciones ambientales adversas (ej. frío extremo) para las familias, especialmente niños. La condición de dependencia del corte de energía (por Carabineros) no justifica reducir el nivel de urgencia a 3, ya que persiste un riesgo vital si no se resuelve el problema de energía.",
+    "La cita no coincide con el mensaje, incluso ignorando mayúsculas y espacios.",
+    "¿Qué condiciones específicas de acceso (ej. restricciones de Carabineros) afectan el suministro de víveres secos y termos?",
+    "¿Existen alternativas para cocinar con gas en el lugar si no se resuelve el corte de energía?"
+  ],
+  "segundos": 27.256,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

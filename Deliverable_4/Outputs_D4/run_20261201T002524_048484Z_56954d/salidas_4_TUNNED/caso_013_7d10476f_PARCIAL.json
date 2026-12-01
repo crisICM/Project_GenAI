@@ -1,0 +1,22 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "planchas de zinc",
+      "cantidad": null,
+      "unidad": "piezas"
+    },
+    {
+      "recurso": "rollos de cinta adhesiva",
+      "cantidad": 4,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "nylon",
+      "cantidad": 20,
+      "unidad": "metros"
+    }
+  ],
+  "direccion_objetivo": "Rafael, Tomé",
+  "referencias": "Sede del sector",
+  "urgencia": 3
+}

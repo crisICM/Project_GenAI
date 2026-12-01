@@ -1,0 +1,86 @@
+[
+  {
+    "id": "val1",
+    "mensaje": "¿Me ayudan con sacos? El despacho quedó para Las Codornices 550, segunda entrada a mano derecha.",
+    "direccion_objetivo": "Las Codornices 550",
+    "referencias_acceso": "segunda entrada a mano derecha",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val2",
+    "mensaje": "De parte de los que están juntando útiles: déjenlos en la posta de Santa Ñipa. El mesón está al costado de los estacionamientos.",
+    "direccion_objetivo": "posta de Santa Ñipa",
+    "referencias_acceso": "costado de los estacionamientos",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val3",
+    "mensaje": "Se acordó enviar las toallas a la costanera de Puerto Arce. Esperamos confirmar el acceso más tarde.",
+    "direccion_objetivo": "costanera de Puerto Arce",
+    "referencias_acceso": null,
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val4",
+    "mensaje": "Para repartir los baldes, primero ubiquen el barrio La Azucena; se llega por el pasadizo de madera.",
+    "direccion_objetivo": "barrio La Azucena",
+    "referencias_acceso": "por el pasadizo de madera",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val5",
+    "mensaje": "No logro ubicar una dirección. Estoy más allá del letrero doblado con una cinta naranja y acá espero las linternas.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "más allá del letrero doblado con una cinta naranja",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val6",
+    "mensaje": "La dirección de las baterías estaba al revés: es Los Juncos 91, en la puerta que tiene un dibujo de sol.",
+    "direccion_objetivo": "Los Juncos 91",
+    "referencias_acceso": "la puerta que tiene un dibujo de sol",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val7",
+    "mensaje": "Las ollas saldrán desde mi local. Entrega en el almacén vecinal de Rincón Olmo, recibimos en el patio por el lado del canal.",
+    "direccion_objetivo": "almacén vecinal de Rincón Olmo",
+    "referencias_acceso": "patio por el lado del canal",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val8",
+    "mensaje": "Los encargados discuten si recibir en el patio de la parroquia o en el patio del colegio. Esperen confirmación del sitio.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val9",
+    "mensaje": "Aviso, desde Meseta Verde ofrecemos una linterna y un botiquín si algún vecino lo solicita.",
+    "direccion_objetivo": null,
+    "referencias_acceso": null,
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val10",
+    "mensaje": "Queremos coordinar frazadas en la multicancha de Santa Luma. Aún no describen ninguna entrada.",
+    "direccion_objetivo": "multicancha de Santa Luma",
+    "referencias_acceso": null,
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val11",
+    "mensaje": "Si traen agua, déjenla junto al carrito oxidado donde se acaba la vereda. No figura el nombre de este lugar.",
+    "direccion_objetivo": null,
+    "referencias_acceso": "junto al carrito oxidado donde se acaba la vereda",
+    "origen": "sintético Codex"
+  },
+  {
+    "id": "val12",
+    "mensaje": "Nunca llegó la llave de la sala del sindicato. Usaremos el centro cultural de Peñablanca, por el acceso que está después del paradero.",
+    "direccion_objetivo": "centro cultural de Peñablanca",
+    "referencias_acceso": "por el acceso que está después del paradero",
+    "origen": "sintético Codex"
+  }
+]

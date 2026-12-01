@@ -1,0 +1,72 @@
+{
+  "urgencia": {
+    "nivel": 4,
+    "motivo_principal": "Riesgo serio de inundación por canalón inestable y necesidad inmediata de protección estructural",
+    "requiere_rescate_humano": false
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "REPARACION_INSTALACIONES",
+      "descripcion": "Reforzar canalón con sacos de cemento (evitar desbordamiento)",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "5 sacos de cemento mojados por lluvia previa; riesgo de desbordamiento si llueve de nuevo",
+      "condicion_texto": "Condición: Riesgo activo de inundación por canalón inestable",
+      "id": "o_254428d14aef5e3507e2_1",
+      "estado_condicion": "DESCONOCIDA"
+    },
+    {
+      "tipo": "PROTECCION_ESTRUCTURAL",
+      "descripcion": "Tapar muro con plástico grueso/nylon para evitar filtraciones",
+      "origen": "SOLICITADO",
+      "evidencia": "4 metros de plástico grueso/nylon para proteger muro antes de que ceda",
+      "id": "o_d78fa644bcddeae1aeee_1"
+    },
+    {
+      "tipo": "MOBILIARIO_INSTALACION",
+      "descripcion": "Armado de puesto de mando con 3 mesones",
+      "origen": "SOLICITADO",
+      "evidencia": "Falta 3 mesones para el puesto de mando",
+      "id": "o_789be153442058bbd6c4_1"
+    },
+    {
+      "tipo": "MOBILIARIO_INSTALACION",
+      "descripcion": "Sillas plegables para reunión comunitaria",
+      "origen": "SOLICITADO",
+      "evidencia": "Falta 20 sillas plegables",
+      "id": "o_edccb181333e97a932b0_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Sede de la junta de Tomé Alto, frente a la cancha",
+    "referencias_acceso": "Patio de la sede",
+    "localidad_detectada": "Tomé Alto",
+    "estado_ruta": null,
+    "estado_ubicacion": "PARCIAL"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "sillas plegables",
+      "cantidad": 20,
+      "unidad": "unidades",
+      "evidencia": "20 sillas plegables",
+      "id": "s_765eefa4dd3cc4d308d1_1"
+    },
+    {
+      "recurso": "mesones",
+      "cantidad": 3,
+      "unidad": "unidades",
+      "evidencia": "3 mesones para armar el puesto de mando",
+      "id": "s_67e9f49fa50ea6291afb_1"
+    },
+    {
+      "recurso": "plástico grueso o nylon",
+      "cantidad": 4,
+      "unidad": "metros",
+      "evidencia": "4 metros de plástico grueso o nylon",
+      "id": "s_ba2e7039358f0768dbfa_1"
+    }
+  ],
+  "suministros_condicionales": [],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

@@ -1,0 +1,42 @@
+{
+  "urgencia": {
+    "nivel": null,
+    "motivo_principal": null,
+    "requiere_rescate_humano": null
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "TRANSPORTE",
+      "descripcion": "Entregar 6 linternas y 10 frazadas a familias en Tomé/Coliumo",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "Me pasaron un pedido de 6 linternas y 10 frazadas",
+      "id": "o_4fc55734a04244b53e22_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Revisión Manual",
+    "referencias_acceso": null,
+    "localidad_detectada": "Tomé o Coliumo",
+    "estado_ruta": null,
+    "estado_ubicacion": "AMBIGUA"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "linternas",
+      "cantidad": 6,
+      "unidad": "unidades",
+      "evidencia": "Me pasaron un pedido de 6 linternas",
+      "id": "s_acd9168b353193293b1d_1"
+    },
+    {
+      "recurso": "frazadas",
+      "cantidad": 10,
+      "unidad": "unidades",
+      "evidencia": "y 10 frazadas",
+      "id": "s_362f270e714a8f8381a9_1"
+    }
+  ],
+  "suministros_condicionales": [],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

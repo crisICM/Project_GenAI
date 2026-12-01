@@ -1,0 +1,22 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "barriles de schop",
+      "cantidad": 4,
+      "unidad": "unidades"
+    },
+    {
+      "recurso": "cajas de carne para asar",
+      "cantidad": 15,
+      "unidad": "cajas"
+    },
+    {
+      "recurso": "parlante JBL gigante",
+      "cantidad": null,
+      "unidad": "unidades"
+    }
+  ],
+  "direccion_objetivo": "Cerro Alegre, intersección con la escalera Caracol cerca del kiosko del Guatón Lucho",
+  "referencias": "Entrar por la puerta principal del loly con el barrial",
+  "urgencia": 5
+}

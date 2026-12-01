@@ -1,0 +1,43 @@
+{
+  "id_mensaje": "caso_011_e9975d7d",
+  "estado": "PARCIAL",
+  "salida_7_claves": {
+    "urgencia": {
+      "nivel": null,
+      "motivo_principal": null,
+      "requiere_rescate_humano": null
+    },
+    "requerimientos_operativos": [],
+    "ubicacion": {
+      "direccion_objetivo": null,
+      "referencias_acceso": null,
+      "localidad_detectada": "Tomé",
+      "estado_ruta": null,
+      "estado_ubicacion": "PARCIAL"
+    },
+    "suministros_confirmados": [],
+    "suministros_condicionales": [],
+    "exclusiones_detectadas": [
+      {
+        "recurso": "botellas de agua",
+        "motivo": "DONACION_OFRECIDA",
+        "evidencia": "Tenemos 40 botellas de agua para donar"
+      }
+    ],
+    "trazabilidad_calculos": []
+  },
+  "salida_4_claves": {
+    "suministros_solicitados": [],
+    "direccion_objetivo": null,
+    "referencias": null,
+    "urgencia": null
+  },
+  "vista_4_provisional": true,
+  "pendientes_revision": [
+    "Confirmar el nivel de urgencia (5–1) para las botellas de agua, al no estar definido en el mensaje original ni en el contexto.",
+    "Confirmar urgencia: el mensaje no permite asignar un nivel.",
+    "¿Qué tipo de agrupación o destino específico necesita las botellas de agua?"
+  ],
+  "segundos": 11.323,
+  "nota_vista_4": "Proyección con pérdidas. En PARCIAL es provisional: conserva posibles errores semánticos, usa null para cantidades con errores detectados y no activa condiciones desconocidas. Revisar la salida de 7 claves y el trace."
+}

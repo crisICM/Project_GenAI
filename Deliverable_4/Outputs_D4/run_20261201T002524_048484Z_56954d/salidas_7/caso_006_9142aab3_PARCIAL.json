@@ -1,0 +1,95 @@
+{
+  "urgencia": {
+    "nivel": 4,
+    "motivo_principal": "Inundación extrema con riesgo de daños prolongados y falta de luz en la zona",
+    "requiere_rescate_humano": true
+  },
+  "requerimientos_operativos": [
+    {
+      "tipo": "TRANSPORTE",
+      "descripcion": "Entregar frazadas para los damnificados en Dichato",
+      "origen": "SOLICITADO",
+      "evidencia": "traigan solo las frazadas que faltan",
+      "id": "o_d39ab00cea5aaf3c842f_1"
+    },
+    {
+      "tipo": "TRANSPORTE",
+      "descripcion": "Entregar linternas con pilas para la zona afectada",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "sumen linternas con pilas",
+      "condicion_texto": "si el camión llega tarde por oscurecer y hay falla de luz en la zona",
+      "id": "o_c40b5d59ce56f557f756_1",
+      "estado_condicion": "DESCONOCIDA"
+    },
+    {
+      "tipo": "RESCATE",
+      "descripcion": "Evaluar rescate de personas afectadas por inundación",
+      "origen": "REQUIERE_EVALUACION",
+      "evidencia": "9 damnificados en casa del portón verde",
+      "id": "o_38032469c7db17525af2_1"
+    }
+  ],
+  "ubicacion": {
+    "direccion_objetivo": "Dichato",
+    "referencias_acceso": "Casa del portón verde",
+    "localidad_detectada": "Dichato",
+    "estado_ruta": null,
+    "estado_ubicacion": "PARCIAL"
+  },
+  "suministros_confirmados": [
+    {
+      "recurso": "frazadas",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "cero frazadas que prometieron mandar anoche a Dichato",
+      "rango": {
+        "minimo": 0,
+        "maximo": 0
+      },
+      "id": "s_8d79c305c66a6054d90f_1"
+    },
+    {
+      "recurso": "linternas",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "cero linternas que prometieron mandar anoche a Dichato",
+      "rango": {
+        "minimo": 0,
+        "maximo": 0
+      },
+      "id": "s_8c0029df2b329782a73d_1"
+    }
+  ],
+  "suministros_condicionales": [
+    {
+      "recurso": "frazadas",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "Si el camión municipal llega antes de que oscurezca traigan solo las frazadas que faltan",
+      "condicion": {
+        "texto": "el camión municipal llega antes de que oscurezca",
+        "efecto": "ALTERNATIVA",
+        "reemplaza_evidencia": "cero frazadas que prometieron mandar anoche a Dichato"
+      },
+      "id": "s_17a9f22377daf6ce2bf9_1",
+      "estado_condicion": "DESCONOCIDA",
+      "reemplaza_a_id": "s_8d79c305c66a6054d90f_1"
+    },
+    {
+      "recurso": "linternas",
+      "cantidad": null,
+      "unidad": null,
+      "evidencia": "si llegan tarde sumen linternas con pilas",
+      "condicion": {
+        "texto": "el camión municipal llega tarde",
+        "efecto": "ALTERNATIVA",
+        "reemplaza_evidencia": "cero linternas que prometieron mandar anoche a Dichato"
+      },
+      "id": "s_c4dd90d0dbacaf206d66_1",
+      "estado_condicion": "DESCONOCIDA",
+      "reemplaza_a_id": "s_8c0029df2b329782a73d_1"
+    }
+  ],
+  "exclusiones_detectadas": [],
+  "trazabilidad_calculos": []
+}

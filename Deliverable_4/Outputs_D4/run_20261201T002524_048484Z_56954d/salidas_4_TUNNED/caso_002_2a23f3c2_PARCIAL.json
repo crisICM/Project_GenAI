@@ -1,0 +1,22 @@
+{
+  "suministros_solicitados": [
+    {
+      "recurso": "bencina de 93",
+      "cantidad": 50,
+      "unidad": "litros"
+    },
+    {
+      "recurso": "colchonetas",
+      "cantidad": null,
+      "unidad": null
+    },
+    {
+      "recurso": "raciones de desayuno",
+      "cantidad": null,
+      "unidad": null
+    }
+  ],
+  "direccion_objetivo": "Escuela Gabriela Mistral, Bellavista",
+  "referencias": "Rotonda norte; si está abierta, llevar comida caliente; si está bloqueada por Carabineros, llevar víveres secos y termos",
+  "urgencia": 3
+}
